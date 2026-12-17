@@ -41587,6 +41587,12 @@
       "name": "Foodlink F&B Holdings (India) Limited",
       "exchange": "BSE",
       "isin": "INE0PJD01021"
+    },
+    {
+      "ticker": "545066",
+      "name": "Lalbaba Engineering Limited",
+      "exchange": "BSE",
+      "isin": "INE1EEP01028"
     }
   ]
 }
