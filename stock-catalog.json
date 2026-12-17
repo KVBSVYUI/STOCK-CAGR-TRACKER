@@ -41575,6 +41575,18 @@
       "name": "Social Worth Technologies Limited",
       "exchange": "NSE",
       "isin": "INE563X01029"
+    },
+    {
+      "ticker": "545005",
+      "name": "Paras Healthcare Limited",
+      "exchange": "BSE",
+      "isin": "INE661T01029"
+    },
+    {
+      "ticker": "545033",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "exchange": "BSE",
+      "isin": "INE0PJD01021"
     }
   ]
 }
