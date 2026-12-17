@@ -1,6 +1,6 @@
 {
-  "updated": "2026-10-29",
-  "source": "NSE/BSE equity universe snapshot; updated 2026-10-29 with verified Moneyview Limited listing identifiers (NSE MONEYVIEW, BSE 544953).",
+  "updated": "2026-12-17",
+  "source": "NSE/BSE equity universe snapshot; retained all existing records and appended verified NSE equity listings through 2026-12-17 (including SME and scheme listings). Jio Platforms Limited remains NSE JPL / BSE 545004.",
   "records": [
     {
       "ticker": "1STCUS",
@@ -41383,6 +41383,198 @@
       "name": "Moneyview Limited",
       "exchange": "BSE",
       "isin": "INE0PTN01011"
+    },
+    {
+      "ticker": "PARASHLTH",
+      "name": "Paras Healthcare Limited",
+      "exchange": "NSE",
+      "isin": "INE661T01029"
+    },
+    {
+      "ticker": "BONDADA",
+      "name": "Bondada Engineering Limited",
+      "exchange": "NSE",
+      "isin": "INE0Q8P01029"
+    },
+    {
+      "ticker": "CENTEXTPP",
+      "name": "Century Extrusions Limited",
+      "exchange": "NSE",
+      "isin": "IN9281A01016"
+    },
+    {
+      "ticker": "BLSPOLY",
+      "name": "BLS Polymers Limited",
+      "exchange": "NSE",
+      "isin": "INE0ZCQ01019"
+    },
+    {
+      "ticker": "SFCTECH",
+      "name": "SFC Environmental Technologies Limited",
+      "exchange": "NSE",
+      "isin": "INE0PKN01028"
+    },
+    {
+      "ticker": "ENNATURE",
+      "name": "Ennature Bio Pharma Limited",
+      "exchange": "NSE",
+      "isin": "INE2WCT01016"
+    },
+    {
+      "ticker": "IGLSPIRITS",
+      "name": "IGL Spirits Limited",
+      "exchange": "NSE",
+      "isin": "INE2W6901017"
+    },
+    {
+      "ticker": "BCSSL",
+      "name": "Bombay Coated and Special Steels Limited",
+      "exchange": "NSE",
+      "isin": "INE0XFY01011"
+    },
+    {
+      "ticker": "BAHETI",
+      "name": "Baheti Recycling Industries Limited",
+      "exchange": "NSE",
+      "isin": "INE029Q01017"
+    },
+    {
+      "ticker": "MAXENGS",
+      "name": "Maxwell Engineering Solutions Limited",
+      "exchange": "NSE",
+      "isin": "INE1W3F01014"
+    },
+    {
+      "ticker": "HGSINDIALT",
+      "name": "HGS (India) Limited",
+      "exchange": "NSE",
+      "isin": "INE813R01012"
+    },
+    {
+      "ticker": "VPFL",
+      "name": "Vedant Poly Fabs Limited",
+      "exchange": "NSE",
+      "isin": "INE2RWX01016"
+    },
+    {
+      "ticker": "VEEFIN",
+      "name": "Veefin Solutions Limited",
+      "exchange": "NSE",
+      "isin": "INE0Q0M01015"
+    },
+    {
+      "ticker": "ESFL",
+      "name": "Essen Speciality Films Limited",
+      "exchange": "NSE",
+      "isin": "INE0ITO01014"
+    },
+    {
+      "ticker": "MAHACOAL",
+      "name": "Mahanadi Coalfields Limited",
+      "exchange": "NSE",
+      "isin": "INE03K401026"
+    },
+    {
+      "ticker": "WATRANA",
+      "name": "Watrana Rentals Limited",
+      "exchange": "NSE",
+      "isin": "INE11NS01011"
+    },
+    {
+      "ticker": "MAFATIND",
+      "name": "Mafatlal Industries Limited",
+      "exchange": "NSE",
+      "isin": "INE270B01035"
+    },
+    {
+      "ticker": "FOODLINK",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "exchange": "NSE",
+      "isin": "INE0PJD01021"
+    },
+    {
+      "ticker": "SWARA",
+      "name": "Swara Baby Products Limited",
+      "exchange": "NSE",
+      "isin": "INE1CDT01026"
+    },
+    {
+      "ticker": "MONOMARK",
+      "name": "Monomark Engineering (India) Limited",
+      "exchange": "NSE",
+      "isin": "INE1WHW01011"
+    },
+    {
+      "ticker": "ENCUBE",
+      "name": "Encube Ethicals Limited",
+      "exchange": "NSE",
+      "isin": "INE302V01026"
+    },
+    {
+      "ticker": "SKCIL",
+      "name": "Shri Keshav Cements and Infra Limited",
+      "exchange": "NSE",
+      "isin": "INE260E01014"
+    },
+    {
+      "ticker": "TIERAMET",
+      "name": "Tieramet Limited",
+      "exchange": "NSE",
+      "isin": "INE2S5801018"
+    },
+    {
+      "ticker": "SBTAPES",
+      "name": "Shree Balajee Tapes and Packaging Limited",
+      "exchange": "NSE",
+      "isin": "INE2HP701016"
+    },
+    {
+      "ticker": "TMCINDIA",
+      "name": "TMC Transformers (India) Limited",
+      "exchange": "NSE",
+      "isin": "INE1EKW01013"
+    },
+    {
+      "ticker": "TRAVELPLUS",
+      "name": "Travelstack Tech Limited",
+      "exchange": "NSE",
+      "isin": "INE077301021"
+    },
+    {
+      "ticker": "INTEGRIS",
+      "name": "Integris Medtech Limited",
+      "exchange": "NSE",
+      "isin": "INE05GT01023"
+    },
+    {
+      "ticker": "ACOL",
+      "name": "Aditya Creative Ornaments Limited",
+      "exchange": "NSE",
+      "isin": "INE1V0J01013"
+    },
+    {
+      "ticker": "VERITASFIN",
+      "name": "Veritas Finance Limited",
+      "exchange": "NSE",
+      "isin": "INE448U01011"
+    },
+    {
+      "ticker": "INCRDFIN",
+      "name": "InCred Holdings Limited",
+      "exchange": "NSE",
+      "isin": "INE732W01014"
+    },
+    {
+      "ticker": "LALBABA",
+      "name": "Lalbaba Engineering Limited",
+      "exchange": "NSE",
+      "isin": "INE1EEP01028"
+    },
+    {
+      "ticker": "FIBE",
+      "name": "Social Worth Technologies Limited",
+      "exchange": "NSE",
+      "isin": "INE563X01029"
     }
   ]
 }
