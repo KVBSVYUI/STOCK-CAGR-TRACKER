@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "source": "NSE/BSE equity universe snapshot; retained all existing records and appended verified NSE equity listings through 2026-12-17 (including SME and scheme listings). Jio Platforms Limited remains NSE JPL / BSE 545004.",
+  "updated": "2026-12-18",
+  "source": "NSE/BSE equity universe snapshot; retained existing records and appended verified NSE/BSE equity listings through 2026-12-18, including Atomberg Technologies (NSE ATOMBERG / BSE 545070).",
   "records": [
     {
       "ticker": "1STCUS",
@@ -41593,6 +41593,18 @@
       "name": "Lalbaba Engineering Limited",
       "exchange": "BSE",
       "isin": "INE1EEP01028"
+    },
+    {
+      "ticker": "ATOMBERG",
+      "name": "Atomberg Technologies Limited",
+      "exchange": "NSE",
+      "isin": "INE0PF101013"
+    },
+    {
+      "ticker": "545070",
+      "name": "Atomberg Technologies Limited",
+      "exchange": "BSE",
+      "isin": "INE0PF101013"
     }
   ]
 }
