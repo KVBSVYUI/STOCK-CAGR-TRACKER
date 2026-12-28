@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "source": "NSE/BSE equity universe snapshot; retained existing records and appended verified NSE/BSE equity listings through 2026-12-28, including Anjali LabTech Limited (NSE ANJALILAB / BSE 545086).",
+  "source": "NSE/BSE equity universe snapshot; retained existing records and appended verified NSE/BSE equity listings through 2026-12-28, including Anjali LabTech, Svatantra Microfin, Sillverton Industries, Meta Tech Ventures, Paptech Corp, Govindah Nutrition, Ujin Pharma, Hotel Polo Towers, APPL Containers and Carlsberg India.",
   "records": [
     {
       "ticker": "1STCUS",
@@ -41617,6 +41617,96 @@
       "name": "Anjali LabTech Limited",
       "exchange": "BSE",
       "isin": "INE1L8901028"
+    },
+    {
+      "ticker": "SVATANTRA",
+      "name": "Svatantra Microfin Limited",
+      "exchange": "NSE",
+      "isin": "INE00MX01016"
+    },
+    {
+      "ticker": "545077",
+      "name": "Svatantra Microfin Limited",
+      "exchange": "BSE",
+      "isin": "INE00MX01016"
+    },
+    {
+      "ticker": "SILLVERTON",
+      "name": "Sillverton Industries Limited",
+      "exchange": "NSE",
+      "isin": "INE1C2101020"
+    },
+    {
+      "ticker": "545078",
+      "name": "Sillverton Industries Limited",
+      "exchange": "BSE",
+      "isin": "INE1C2101020"
+    },
+    {
+      "ticker": "545071",
+      "name": "Meta Tech Ventures Limited",
+      "exchange": "BSE",
+      "isin": "INE2IXS01013"
+    },
+    {
+      "ticker": "545072",
+      "name": "Paptech Corp Limited",
+      "exchange": "BSE",
+      "isin": "INE2WC201013"
+    },
+    {
+      "ticker": "545068",
+      "name": "Govindah Nutrition Limited",
+      "exchange": "BSE",
+      "isin": "INE1KBR01019"
+    },
+    {
+      "ticker": "UJINPHARMA",
+      "name": "Ujin Pharma Limited",
+      "exchange": "NSE",
+      "isin": "INE2J9C01014"
+    },
+    {
+      "ticker": "545081",
+      "name": "Ujin Pharma Limited",
+      "exchange": "BSE",
+      "isin": "INE2J9C01014"
+    },
+    {
+      "ticker": "HOTELPOLO",
+      "name": "Hotel Polo Towers Limited",
+      "exchange": "NSE",
+      "isin": "INE2HMM01011"
+    },
+    {
+      "ticker": "545079",
+      "name": "Hotel Polo Towers Limited",
+      "exchange": "BSE",
+      "isin": "INE2HMM01011"
+    },
+    {
+      "ticker": "APPLCONTNR",
+      "name": "APPL Containers Limited",
+      "exchange": "NSE",
+      "isin": "INE1HT701013"
+    },
+    {
+      "ticker": "545080",
+      "name": "APPL Containers Limited",
+      "exchange": "BSE",
+      "isin": "INE1HT701013"
+    },
+    {
+      "ticker": "CARLINDIA",
+      "name": "Carlsberg India Limited",
+      "exchange": "NSE",
+      "isin": "INE2PJK01022"
+    },
+    {
+      "ticker": "545083",
+      "name": "Carlsberg India Limited",
+      "exchange": "BSE",
+      "isin": "INE2PJK01022"
     }
   ]
 }
