@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "source": "NSE/BSE equity universe snapshot; retained existing records and appended verified NSE/BSE equity listings through 2026-12-18, including Atomberg Technologies (NSE ATOMBERG / BSE 545070).",
+  "updated": "2026-12-28",
+  "source": "NSE/BSE equity universe snapshot; retained existing records and appended verified NSE/BSE equity listings through 2026-12-28, including Anjali LabTech Limited (NSE ANJALILAB / BSE 545086).",
   "records": [
     {
       "ticker": "1STCUS",
@@ -41605,6 +41605,18 @@
       "name": "Atomberg Technologies Limited",
       "exchange": "BSE",
       "isin": "INE0PF101013"
+    },
+    {
+      "ticker": "ANJALILAB",
+      "name": "Anjali LabTech Limited",
+      "exchange": "NSE",
+      "isin": "INE1L8901028"
+    },
+    {
+      "ticker": "545086",
+      "name": "Anjali LabTech Limited",
+      "exchange": "BSE",
+      "isin": "INE1L8901028"
     }
   ]
 }
