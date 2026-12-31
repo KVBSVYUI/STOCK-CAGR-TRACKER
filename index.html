@@ -374,7 +374,7 @@ window.addEventListener('unhandledrejection',function(e){
 import {initializeApp} from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
 import {getAuth,onAuthStateChanged,createUserWithEmailAndPassword,signInWithEmailAndPassword,updateProfile,signOut,reauthenticateWithCredential,EmailAuthProvider,updatePassword} from "https://www.gstatic.com/firebasejs/12.2.1/firebase-auth.js";
 import {getFirestore,collection,addDoc,deleteDoc,updateDoc,setDoc,doc,onSnapshot,query,orderBy,serverTimestamp} from "https://www.gstatic.com/firebasejs/12.2.1/firebase-firestore.js";
-const CONFIG=window.APP_CONFIG||{},root=document.getElementById('root');let app,auth,db,unsubTrades=null,unsubCharges=null,unsubFundProfits=null,unsubRentalIncome=null,trades=[],charges=[],fundProfits=[],rentalIncome=[],selectedYear='all',selectedRentYear='all';
+const CONFIG=window.APP_CONFIG||{},root=document.getElementById('root');let app,auth,db,unsubTrades=null,unsubCharges=null,unsubFundProfits=null,unsubRentalIncome=null,trades=[],charges=[],fundProfits=[],rentalIncome=[],selectedYear=String(new Date().getFullYear()),selectedRentYear=String(new Date().getFullYear());
 const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2}).format(Number(n)||0);
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]));
 const fmt=d=>d?new Date(d+'T00:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}):'—';
